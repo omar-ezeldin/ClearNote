@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ClearNote</string>
+
+    <!-- Navigation & Common Actions -->
+    <string name="action_back">رجوع</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_close">إغلاق</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_restore">استعادة</string>
+    <string name="action_share">مشاركة</string>
+    <string name="action_more">خيارات إضافية</string>
+    <string name="action_undo">تراجع</string>
+    <string name="action_redo">إعادة</string>
+    <string name="action_pin">تثبيت الملاحظة</string>
+    <string name="action_unpin">إلغاء التثبيت</string>
+    <string name="action_move_to_trash">نقل إلى سلة المهملات</string>
+    <string name="action_export_txt">تصدير كملف نصي (.txt)</string>
+    <string name="action_ok">حسناً</string>
+
+    <!-- Home Screen -->
+    <string name="home_new_note">ملاحظة جديدة</string>
+    <string name="home_search_hint">ابحث في ملاحظاتك…</string>
+    <string name="home_clear_search">مسح البحث</string>
+    <string name="home_trash_title">سلة المهملات</string>
+    <string name="home_settings_title">الإعدادات</string>
+    <string name="home_pinned_section">المثبتة</string>
+    <string name="home_other_section">الملاحظات</string>
+    <string name="home_note_count_one">ملاحظة واحدة</string>
+    <string name="home_note_count_other">%1$d ملاحظات</string>
+    <string name="home_empty_title">لا توجد ملاحظات بعد</string>
+    <string name="home_empty_subtitle">اضغط على «ملاحظة جديدة» بالأسفل لكتابة أول ملاحظة. بسيط وهادئ وبدون إعلانات.</string>
+    <string name="home_search_empty_title">لا توجد نتائج مطابقة</string>
+    <string name="home_search_empty_subtitle">جرّب كلمة أخرى أو امسح مربع البحث.</string>
+    <string name="home_view_list">عرض قائمة</string>
+    <string name="home_view_grid">عرض شبكة</string>
+    <string name="home_untitled">ملاحظة بدون عنوان</string>
+    <string name="home_moved_to_trash">تم النقل إلى سلة المهملات</string>
+    <string name="home_empty_note_discarded">تم تجاهل الملاحظة الفارغة</string>
+
+    <!-- Sort Options -->
+    <string name="sort_label">ترتيب</string>
+    <string name="sort_updated_desc">آخر تعديل</string>
+    <string name="sort_created_desc">تاريخ الإنشاء</string>
+    <string name="sort_title_asc">العنوان (أ–ي)</string>
+
+    <!-- Note Colors -->
+    <string name="note_color_title">لون الملاحظة</string>
+    <string name="color_none">افتراضي</string>
+    <string name="color_sand">رملي</string>
+    <string name="color_sage">أخضر هادئ</string>
+    <string name="color_sky">سماوي</string>
+    <string name="color_blush">وردي دافئ</string>
+    <string name="color_lavender">لافندر</string>
+
+    <!-- Editor Screen -->
+    <string name="editor_title_hint">العنوان</string>
+    <string name="editor_body_hint">ابدأ الكتابة…</string>
+    <string name="editor_saved">تم الحفظ</string>
+    <string name="editor_words_one">كلمة واحدة</string>
+    <string name="editor_words_other">%1$d كلمة</string>
+    <string name="editor_text_size">حجم الخط</string>
+    <string name="editor_color">اللون</string>
+    <string name="editor_share_chooser">مشاركة الملاحظة عبر</string>
+    <string name="editor_export_success">تم تصدير الملاحظة</string>
+    <string name="editor_export_failed">تعذر تصدير الملاحظة</string>
+
+    <!-- Trash Screen -->
+    <string name="trash_title">سلة المهملات</string>
+    <string name="trash_info_banner">تبقى الملاحظات المحذوفة هنا لمدة 30 يوماً قبل حذفها نهائياً.</string>
+    <string name="trash_empty_action">إفراغ السلة</string>
+    <string name="trash_empty_confirm_title">إفراغ سلة المهملات؟</string>
+    <string name="trash_empty_confirm_body">سيتم حذف جميع الملاحظات في السلة نهائياً ولا يمكن التراجع عن ذلك.</string>
+    <string name="trash_delete_forever">حذف نهائي</string>
+    <string name="trash_delete_confirm_title">حذف نهائي؟</string>
+    <string name="trash_delete_confirm_body">سيتم حذف هذه الملاحظة نهائياً ولن يمكن استعادتها.</string>
+    <string name="trash_days_left_today">تُحذف خلال 30 يوماً</string>
+    <string name="trash_days_left_one">متبقي يوم واحد</string>
+    <string name="trash_days_left_other">متبقي %1$d يوم</string>
+    <string name="trash_no_notes_title">سلة المهملات فارغة</string>
+    <string name="trash_no_notes_subtitle">الملاحظات التي تحذفها ستظهر هنا لمدة 30 يوماً لتتمكن من استعادتها في أي وقت.</string>
+    <string name="trash_restored">تمت استعادة الملاحظة</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_section_reading">القراءة والمظهر</string>
+    <string name="settings_theme">المظهر</string>
+    <string name="settings_theme_warm_paper">ورق دافئ</string>
+    <string name="settings_theme_light">فاتح</string>
+    <string name="settings_theme_dark">داكن</string>
+    <string name="settings_theme_system">تلقائي</string>
+
+    <string name="settings_font_size">حجم الخط</string>
+    <string name="settings_font_small">صغير</string>
+    <string name="settings_font_normal">عادي</string>
+    <string name="settings_font_large">كبير</string>
+    <string name="settings_font_extra_large">كبير جداً</string>
+    <string name="settings_preview_title">معاينة شكل الملاحظة</string>
+    <string name="settings_preview_body">هكذا ستظهر ملاحظاتك. خط واضح ومريح للعين وبدون أي تشتيت.</string>
+
+    <string name="settings_layout">تخطيط الملاحظات</string>
+    <string name="settings_layout_list">قائمة</string>
+    <string name="settings_layout_grid">شبكة</string>
+    <string name="settings_sort">الترتيب الافتراضي</string>
+
+    <string name="settings_language">اللغة</string>
+    <string name="settings_lang_system">لغة الهاتف</string>
+    <string name="settings_lang_english">English</string>
+    <string name="settings_lang_arabic">العربية</string>
+
+    <string name="settings_section_backup">النسخ الاحتياطي والاستعادة</string>
+    <string name="settings_trash_row">سلة المهملات</string>
+    <string name="settings_trash_count_zero">فارغة</string>
+    <string name="settings_trash_count_one">ملاحظة واحدة</string>
+    <string name="settings_trash_count_other">%1$d ملاحظات</string>
+    <string name="settings_backup_now">حفظ نسخة احتياطية</string>
+    <string name="settings_backup_subtitle">حفظ جميع الملاحظات في ملف JSON واحد</string>
+    <string name="settings_restore_now">استعادة من نسخة احتياطية</string>
+    <string name="settings_restore_subtitle">استيراد الملاحظات من ملف ClearNote</string>
+    <string name="backup_saved_count">تم حفظ النسخة الاحتياطية (%1$d ملاحظات)</string>
+    <string name="backup_failed">تعذر حفظ النسخة الاحتياطية</string>
+    <string name="restore_success_count">تمت استعادة %1$d ملاحظات جديدة</string>
+    <string name="restore_none_new">جميع الملاحظات في النسخة الاحتياطية موجودة بالفعل</string>
+    <string name="restore_failed">ملف النسخة الاحتياطية غير صالح أو تعذر قراءته</string>
+
+    <!-- App Updates & Self-Updater -->
+    <string name="settings_section_updates">تحديثات التطبيق</string>
+    <string name="settings_current_version">الإصدار الحالي: v%1$s</string>
+    <string name="settings_auto_update">التحقق من التحديثات تلقائياً</string>
+    <string name="settings_auto_update_subtitle">يتحقق بهدوء عبر GitHub Releases</string>
+    <string name="settings_check_updates">التحقق من التحديثات</string>
+    <string name="update_checking">جاري التحقق من التحديثات…</string>
+    <string name="update_up_to_date">أنت تستخدم أحدث إصدار (v%1$s)</string>
+    <string name="update_available_title">يتوفر تحديث جديد: %1$s</string>
+    <string name="update_banner_title">تحديث جديد جاهز (%1$s)</string>
+    <string name="update_banner_action">تحديث</string>
+    <string name="update_download_install">تنزيل وتثبيت</string>
+    <string name="update_downloading">جاري تنزيل التحديث… %1$d%%</string>
+    <string name="update_download_progress_bytes">%1$s / %2$s</string>
+    <string name="update_ready_install">تم تنزيل التحديث</string>
+    <string name="update_install_now">تثبيت التحديث</string>
+    <string name="update_no_apk_asset">الإصدار %1$s لا يحتوي على ملف APK بعد.</string>
+    <string name="update_error_prefix">تعذر التحقق من التحديثات: %1$s</string>
+    <string name="update_permission_title">السماح بتثبيت التحديثات</string>
+    <string name="update_permission_body">لتثبيت تحديثات ClearNote مباشرة، اسمح بخيار «تثبيت التطبيقات غير المعروفة» لتطبيق ClearNote من إعدادات أندرويد ثم ارجع هنا.</string>
+    <string name="update_permission_open_settings">فتح الإعدادات</string>
+    <string name="update_open_release_page">عرض على GitHub</string>
+
+    <!-- About -->
+    <string name="settings_section_about">حول ClearNote</string>
+    <string name="about_ad_free_badge">خالي من الإعلانات 100% وبخصوصية تامة</string>
+    <string name="about_ad_free_desc">ملاحظاتك محفوظة على هاتفك فقط. بدون إعلانات، بدون تتبع، وبدون حسابات.</string>
+    <string name="about_github_repo">المصدر والإصدارات على GitHub</string>
+</resources>

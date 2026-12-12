@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ClearNote</string>
+
+    <!-- Navigation & Common Actions -->
+    <string name="action_back">Back</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_close">Close</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_restore">Restore</string>
+    <string name="action_share">Share</string>
+    <string name="action_more">More options</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_redo">Redo</string>
+    <string name="action_pin">Pin note</string>
+    <string name="action_unpin">Unpin note</string>
+    <string name="action_move_to_trash">Move to Trash</string>
+    <string name="action_export_txt">Export as .txt</string>
+    <string name="action_ok">OK</string>
+
+    <!-- Home Screen -->
+    <string name="home_new_note">New Note</string>
+    <string name="home_search_hint">Search your notes…</string>
+    <string name="home_clear_search">Clear search</string>
+    <string name="home_trash_title">Trash</string>
+    <string name="home_settings_title">Settings</string>
+    <string name="home_pinned_section">Pinned</string>
+    <string name="home_other_section">Notes</string>
+    <string name="home_note_count_one">%1$d note</string>
+    <string name="home_note_count_other">%1$d notes</string>
+    <string name="home_empty_title">No notes yet</string>
+    <string name="home_empty_subtitle">Tap “New Note” below to write your first note. Clean, calm, and completely ad-free.</string>
+    <string name="home_search_empty_title">No matching notes</string>
+    <string name="home_search_empty_subtitle">Try a different word or clear your search.</string>
+    <string name="home_view_list">List view</string>
+    <string name="home_view_grid">Grid view</string>
+    <string name="home_untitled">Untitled note</string>
+    <string name="home_moved_to_trash">Moved to Trash</string>
+    <string name="home_empty_note_discarded">Empty note discarded</string>
+
+    <!-- Sort Options -->
+    <string name="sort_label">Sort</string>
+    <string name="sort_updated_desc">Last edited</string>
+    <string name="sort_created_desc">Date created</string>
+    <string name="sort_title_asc">Title (A–Z)</string>
+
+    <!-- Note Colors -->
+    <string name="note_color_title">Note color</string>
+    <string name="color_none">Default</string>
+    <string name="color_sand">Sand</string>
+    <string name="color_sage">Sage</string>
+    <string name="color_sky">Sky</string>
+    <string name="color_blush">Blush</string>
+    <string name="color_lavender">Lavender</string>
+
+    <!-- Editor Screen -->
+    <string name="editor_title_hint">Title</string>
+    <string name="editor_body_hint">Start writing…</string>
+    <string name="editor_saved">Saved</string>
+    <string name="editor_words_one">%1$d word</string>
+    <string name="editor_words_other">%1$d words</string>
+    <string name="editor_text_size">Text size</string>
+    <string name="editor_color">Color</string>
+    <string name="editor_share_chooser">Share note via</string>
+    <string name="editor_export_success">Note exported</string>
+    <string name="editor_export_failed">Could not export note</string>
+
+    <!-- Trash Screen -->
+    <string name="trash_title">Trash</string>
+    <string name="trash_info_banner">Deleted notes stay here for 30 days before being removed forever.</string>
+    <string name="trash_empty_action">Empty Trash</string>
+    <string name="trash_empty_confirm_title">Empty Trash?</string>
+    <string name="trash_empty_confirm_body">All notes in Trash will be permanently deleted. This cannot be undone.</string>
+    <string name="trash_delete_forever">Delete forever</string>
+    <string name="trash_delete_confirm_title">Delete permanently?</string>
+    <string name="trash_delete_confirm_body">This note will be permanently deleted and cannot be recovered.</string>
+    <string name="trash_days_left_today">Deletes in 30 days</string>
+    <string name="trash_days_left_one">%1$d day left</string>
+    <string name="trash_days_left_other">%1$d days left</string>
+    <string name="trash_no_notes_title">Trash is empty</string>
+    <string name="trash_no_notes_subtitle">Notes you delete will appear here for 30 days so you can restore them anytime.</string>
+    <string name="trash_restored">Note restored</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_reading">Reading &amp; Appearance</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_warm_paper">Warm Paper</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_theme_system">System</string>
+
+    <string name="settings_font_size">Text size</string>
+    <string name="settings_font_small">Small</string>
+    <string name="settings_font_normal">Normal</string>
+    <string name="settings_font_large">Large</string>
+    <string name="settings_font_extra_large">Extra Large</string>
+    <string name="settings_preview_title">Sample Note Preview</string>
+    <string name="settings_preview_body">This is how your notes will look. Clear, calm, and easy on the eyes.</string>
+
+    <string name="settings_layout">Notes layout</string>
+    <string name="settings_layout_list">List</string>
+    <string name="settings_layout_grid">Grid</string>
+    <string name="settings_sort">Default sort</string>
+
+    <string name="settings_language">Language</string>
+    <string name="settings_lang_system">Follow phone</string>
+    <string name="settings_lang_english">English</string>
+    <string name="settings_lang_arabic">العربية</string>
+
+    <string name="settings_section_backup">Backup &amp; Recovery</string>
+    <string name="settings_trash_row">Trash Bin</string>
+    <string name="settings_trash_count_zero">Empty</string>
+    <string name="settings_trash_count_one">%1$d note</string>
+    <string name="settings_trash_count_other">%1$d notes</string>
+    <string name="settings_backup_now">Backup notes to file</string>
+    <string name="settings_backup_subtitle">Save all notes as a single JSON file</string>
+    <string name="settings_restore_now">Restore notes from file</string>
+    <string name="settings_restore_subtitle">Import notes from a ClearNote backup</string>
+    <string name="backup_saved_count">Backup saved (%1$d notes)</string>
+    <string name="backup_failed">Could not save backup</string>
+    <string name="restore_success_count">Restored %1$d new notes</string>
+    <string name="restore_none_new">All notes from backup are already present</string>
+    <string name="restore_failed">Invalid or unreadable backup file</string>
+
+    <!-- App Updates & Self-Updater -->
+    <string name="settings_section_updates">App Updates</string>
+    <string name="settings_current_version">Current version: v%1$s</string>
+    <string name="settings_auto_update">Check for updates automatically</string>
+    <string name="settings_auto_update_subtitle">Checks quietly on GitHub Releases</string>
+    <string name="settings_check_updates">Check for Updates</string>
+    <string name="update_checking">Checking for updates…</string>
+    <string name="update_up_to_date">You are on the latest version (v%1$s)</string>
+    <string name="update_available_title">Update available: %1$s</string>
+    <string name="update_banner_title">New update ready (%1$s)</string>
+    <string name="update_banner_action">Update</string>
+    <string name="update_download_install">Download &amp; Install</string>
+    <string name="update_downloading">Downloading update… %1$d%%</string>
+    <string name="update_download_progress_bytes">%1$s / %2$s</string>
+    <string name="update_ready_install">Update downloaded</string>
+    <string name="update_install_now">Install Update</string>
+    <string name="update_no_apk_asset">Release %1$s does not have an APK file yet.</string>
+    <string name="update_error_prefix">Could not check for updates: %1$s</string>
+    <string name="update_permission_title">Allow App Installs</string>
+    <string name="update_permission_body">To install ClearNote updates directly, allow “Install unknown apps” for ClearNote in Android Settings, then come right back.</string>
+    <string name="update_permission_open_settings">Open Settings</string>
+    <string name="update_open_release_page">View on GitHub</string>
+
+    <!-- About -->
+    <string name="settings_section_about">About ClearNote</string>
+    <string name="about_ad_free_badge">100% Ad-Free &amp; Private</string>
+    <string name="about_ad_free_desc">Your notes stay on your phone. No ads, no tracking, no accounts required.</string>
+    <string name="about_github_repo">Source &amp; Releases on GitHub</string>
+</resources>

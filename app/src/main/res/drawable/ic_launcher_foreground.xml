@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Subtle drop shadow behind the notebook sheet -->
+    <path
+        android:fillColor="#260E2822"
+        android:pathData="M35,30 L62,30 L75,43 L75,77 C75,80.3 72.3,83 69,83 L39,83 C35.7,83 33,80.3 33,77 L33,36 C33,32.7 35.7,30 39,30 Z" />
+
+    <!-- Warm paper rounded notebook page inside the 66dp safe zone -->
+    <path
+        android:fillColor="#FAF6EE"
+        android:pathData="M37,28 L61,28 L74,41 L74,75 C74,78.3 71.3,81 68,81 L37,81 C33.7,81 31,78.3 31,75 L31,34 C31,30.7 33.7,28 37,28 Z" />
+
+    <!-- Folded corner accent -->
+    <path
+        android:fillColor="#E3D9C6"
+        android:pathData="M61,28 L61,38 C61,39.7 62.3,41 64,41 L74,41 Z" />
+
+    <!-- Header bar / title stroke -->
+    <path
+        android:fillColor="#245B4F"
+        android:pathData="M38,40 L55,40 C56.1,40 57,40.9 57,42 C57,43.1 56.1,44 55,44 L38,44 C36.9,44 36,43.1 36,42 C36,40.9 36.9,40 38,40 Z" />
+
+    <!-- Ruled lines -->
+    <path
+        android:fillColor="#C6BAA5"
+        android:pathData="M38,50 L66,50 C67.1,50 68,50.9 68,52 C68,53.1 67.1,54 66,54 L38,54 C36.9,54 36,53.1 36,52 C36,50.9 36.9,50 38,50 Z" />
+
+    <path
+        android:fillColor="#C6BAA5"
+        android:pathData="M38,59 L62,59 C63.1,59 64,59.9 64,61 C64,62.1 63.1,63 62,63 L38,63 C36.9,63 36,62.1 36,61 C36,59.9 36.9,59 38,59 Z" />
+
+    <!-- Warm amber highlight stroke on bottom line -->
+    <path
+        android:fillColor="#D97A42"
+        android:pathData="M38,68 L53,68 C54.1,68 55,68.9 55,70 C55,71.1 54.1,72 53,72 L38,72 C36.9,72 36,71.1 36,70 C36,68.9 36.9,68 38,68 Z" />
+</vector>
